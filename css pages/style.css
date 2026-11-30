@@ -81,11 +81,15 @@ align-items: center;
 }
 /* ^ can do the transition individually or you can put "all" in instead */
 .nav-link:hover {
-    transform:scale(1.25);
+    transform:scale(1.15);
     background-color:#e692a7 ;
     color: #e5446d;
 }
 
+.project-nav {
+    margin: 10px 90px 10px 90px;
+    text-align: center;
+}
 
 .active-link {
   background-color: #ff8966 ;
