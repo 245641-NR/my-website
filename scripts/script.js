@@ -88,26 +88,119 @@ const favoriteSubject = "Math"
 
 
 //Method 1: Concatenation
-const message = "Hello, my name is " + userName + " and I am " + userAge + " years old. My favorite subject is " +favoriteSubject
-console.log(message)
+// const message = "Hello, my name is " + userName + " and I am " + userAge + " years old. My favorite subject is " +favoriteSubject
+// console.log(message)
 
-//Method 2: Template Literals
-// ` is button left of 1
-const messageTwo = `Hello, my name is ${userName}. I am ${userAge+2} years old. My favorite subject is ${favoriteSubject}`
-console.log(messageTwo)
+// //Method 2: Template Literals //
+// // ` is button left of 1
+// const messageTwo = `Hello, my name is ${userName}. I am ${userAge+2} years old. My favorite subject is ${favoriteSubject}`
+// console.log(messageTwo)
 
-//Multi-Line String \n
-const bio = `
-=== USER PROFILE ===
-Name: ${userName}
-Age: ${userAge}
-Favorite Subject: ${favoriteSubject}
-`
-console.log(bio)
+// //Multi-Line String \n
+// const bio = `
+// === USER PROFILE ===
+// Name: ${userName}
+// Age: ${userAge}
+// Favorite Subject: ${favoriteSubject}
+// `
+// console.log(bio)
 
-console.log(Number(userAge) * .04)
+// console.log(Number(userAge) * .04)
 
 
+
+// Javascript funtions //
+
+
+// Standard Function //
+// function, function name, then what func does \\
+// if the value sty the same, use const;
+//  if it changes, use set \\
+function slope(x1, y1, x2, y2) {
+    const numerator = y2 - y1;
+    const denominator = x2- x1;
+
+    if (denominator === 0) {
+        return NaN
+        // (console.log() to check)
+    }
+
+    const slope = numerator / denominator;
+
+    return slope
+}
+
+
+
+// PART ONE //
+
+function tempConvert(tempF) {
+    const celsius = (tempF - 32)*5/9
+    return celsius
+}
+ 
+const tempUno = tempConvert(212)
+console.log(`the tempurature is ${tempUno} degrees`)  
+
+const tempDos = tempConvert(68)
+console.log(`the tempurature is ${tempDos} degrees`)
+
+// PART TWO //
+const milesToKilometers = (miles) => miles * 1.609
+
+const milesUno = milesToKilometers(5)
+console.log(milesUno)
+
+const milesDos = milesToKilometers(26.2)
+console.log(milesDos)
+
+// PART THREE //
+function calculateTotalCost(price, taxRate, shippingFee) {
+    const totalCost = (price * taxRate) + shippingFee + price
+    return totalCost
+}
+
+const calcTHIS = calculateTotalCost(50, 0.06, 8)
+console.log(calcTHIS)
+
+
+
+// Arrow Functions
+// const, function_name = (parameters) => {
+    // Body of function 
+// // }
+
+// const slope2 = (x1,y1,x2,y2) => {
+//     const numerator = y2 - y1;
+//     const denominator = x2- x1;
+
+//     if (denominator === 0) {
+//         return NaN
+//         // (console.log() to check)
+//     }
+
+//     const slope = numerator / denominator;
+
+//     return slope
+// }
+
+// usersslope = slope2(5,17,1,7)
+// console.log(usersslope)
+
+// Basic Arrow Function //
+// const function_name = (parameters) => code to be executed
+
+// const tipCalculator = (billAmnt, tipPercent) => billAmnt * tipPercent/100
+
+// const tip = tipCalculator(100,20)
+// console.log(`The tip is $${tip}`) // String literal 
+
+
+
+
+
+
+// console.log('hello')
 
 
 // const amount = Number(prompt("Enter Bill Total:"))

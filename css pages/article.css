@@ -24,10 +24,10 @@
     /* width: 80%; */
     /* justify-content: space-between; */
     /* justify-content: center; */
-    /* border: solid gray; */
+    border: solid gray 1px;
     margin: 2% 10% 1% 10%;
-    padding: 4%;
-    border-radius: 10%;
+    padding: 2%;
+    border-radius:50px;
 }
 
 
