@@ -1,0 +1,94 @@
+.entire {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-image:url(../Images/PlanPage_bg_image.jpeg) ;
+}
+
+.upper-box {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: black 2px solid;
+    width: 50%;
+    height: 25% ;
+    background-color: white;
+}
+
+.upper-box h1 {
+    text-align: center;
+    /* justify-content: center; */
+}
+
+.upper-box p {
+    color: #202842;
+    padding: 5%;
+    text-align: center;
+}
+
+.fa-toggle-on {
+    /* display:flex; */
+    align-items: center;
+    justify-content: center;
+    font-size:x-large;
+    color: #4265e3;
+    padding: 5%;
+}
+
+.two-options {
+    display: flex;
+    /* border: black solid 2px; */
+    width: 50%;
+    /* text-align: center; */
+}
+
+.middle-box {
+    display:flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    width: 85%;
+    height: 50%;
+    border: 2px black solid;
+    background-color: white;
+
+}
+
+.mids {
+    width: 30%;
+    border: 2px black solid;
+}
+
+
+.box-uno {
+    /* border: black solid 2px; */
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.topp {
+    width:90% ;
+    height: 25%;
+    margin: 2%;
+    border: black 2px solid;
+    text-align:center;
+}
+
+.midd {
+    /* display: flex; */
+    /* justify-content: space-evenly; */
+    width:90% ;
+    height: 40%;
+    margin: 2%;
+    border: black 2px solid;
+    text-align:left;
+}
+
+.midd ol {
+    
+}
