@@ -58,7 +58,7 @@
 }
 
 .mids {
-    width: 30%;
+    width: 32%;
     border: 2px black solid;
 }
 
@@ -72,6 +72,9 @@
 }
 
 .topp {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
     width:90% ;
     height: 25%;
     margin: 2%;
@@ -80,15 +83,99 @@
 }
 
 .midd {
-    /* display: flex; */
-    /* justify-content: space-evenly; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
     width:90% ;
     height: 40%;
     margin: 2%;
     border: black 2px solid;
     text-align:left;
+    font-size: small;
 }
 
-.midd ol {
+/* .freetrial {
+    display: inline;
+} */
+
+
+.new-usr{
+    display: flex;
+    justify-content: flex-end;
+    /* display: inline-block; */
+    width: 100%;
+    border: solid black 2px;
+}
+
+.bott{
+    border: solid black 2px;
+    padding: 6%;
+    margin-top:10%;
+}
     
+
+.box-dos {
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    justify-content: center;
+}
+
+.toptop {
+    width: 90%;
+    border: 2px black solid;
+}
+
+.second1 {
+    text-align: center;
+    /* border: black solid 2px; */
+    padding: 10px;
+}
+
+.second2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.midmid-box {
+    display: flex;
+    flex-direction: column;
+    border: black 2px solid;
+    width:90%;
+    padding: 4%;
+}
+
+
+.requests {
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+.mau {
+    color:#4265e3;
+    font-size:small;
+}
+
+.bottmid {
+     display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width:90% ;
+    height: 30%;
+    margin: 2%;
+    border: black 2px solid;
+    text-align:left;
+    font-size: small;
+}
+.bott2 {
+    border: solid black 2px;
+    padding: 6%;
+    margin-top:9%;
+    background-color:#4265e3;
+    color: white;
 }
