@@ -13,10 +13,15 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border: black 2px solid;
+    /* border: black 2px solid; */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 5);
     width: 50%;
     height: 25% ;
+    margin: 5px;
     background-color: white;
+    border-radius: 50px;
+    font-family: "Roboto Condensed", sans-serif;
+
 }
 
 .upper-box h1 {
@@ -52,14 +57,18 @@
     flex-direction: row;
     width: 85%;
     height: 50%;
-    border: 2px black solid;
-    background-color: white;
+    /* border: 2px black solid; */
+    /* background-color: white; */
 
 }
 
 .mids {
-    width: 32%;
-    border: 2px black solid;
+    width: 31%;
+    /* border: 2px black solid; */
+    background-color: white;
+    border-radius: 50px;
+    font-family: "Roboto Condensed", sans-serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 5);
 }
 
 
@@ -78,7 +87,7 @@
     width:90% ;
     height: 25%;
     margin: 2%;
-    border: black 2px solid;
+    /* border: black 2px solid; */
     text-align:center;
 }
 
@@ -89,7 +98,7 @@
     width:90% ;
     height: 40%;
     margin: 2%;
-    border: black 2px solid;
+    /* border: black 2px solid; */
     text-align:left;
     font-size: small;
 }
@@ -104,13 +113,16 @@
     justify-content: flex-end;
     /* display: inline-block; */
     width: 100%;
-    border: solid black 2px;
+    /* border: solid black 2px; */
 }
 
 .bott{
-    border: solid black 2px;
+    /* border: solid black 2px; */
     padding: 6%;
     margin-top:10%;
+    color: gray;
+    border-radius: 50px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 5);
 }
     
 
@@ -124,7 +136,7 @@
 
 .toptop {
     width: 90%;
-    border: 2px black solid;
+    /* border: 2px black solid; */
 }
 
 .second1 {
@@ -143,7 +155,7 @@
 .midmid-box {
     display: flex;
     flex-direction: column;
-    border: black 2px solid;
+    /* border: black 2px solid; */
     width:90%;
     padding: 4%;
 }
@@ -152,11 +164,14 @@
 .requests {
     display: flex;
     justify-content: space-between;
-    border: 2px solid black;
+    /* border: 2px solid black; */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 5);
+    border-radius: 50px;
     padding: 15px;
 }
 
 .mau {
+    margin: 5px;
     color:#4265e3;
     font-size:small;
 }
@@ -168,14 +183,27 @@
     width:90% ;
     height: 30%;
     margin: 2%;
-    border: black 2px solid;
+    /* border: black 2px solid; */
     text-align:left;
     font-size: small;
 }
 .bott2 {
-    border: solid black 2px;
+    /* border: solid black 2px; */
+    border-radius: 50px;
     padding: 6%;
     margin-top:9%;
-    background-color:#4265e3;
+    background-color:#4265e3; 
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 5);
     color: white;
+}
+
+.nocredit {
+    /* width: 2; */
+    /* border: black solid 2px; */
+    justify-content: center;
+    /* background-color: white; */
+    margin: 20px;
+    padding: 20px;
+    font-family: "Roboto Condensed", sans-serif;
+    color: gray;
 }
