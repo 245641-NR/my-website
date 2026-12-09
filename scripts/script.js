@@ -163,6 +163,46 @@ function calculateTotalCost(price, taxRate, shippingFee) {
 const calcTHIS = calculateTotalCost(50, 0.06, 8)
 console.log(calcTHIS)
 
+// Javascript Arrays
+
+// an array of strings
+const fruits = ["Apple", "Banana", "Cherry", "Mango"]
+// to call, fruits[0]
+
+
+
+// Array PART 1:
+const myPlaylist = ["Sweet Life","Pyramids", "Ivy", "Sierra Leone"]
+console.log(myPlaylist)
+console.log(myPlaylist.length)
+
+// Array PART 2:
+console.log(myPlaylist[0])
+console.log(myPlaylist[2])
+console.log(myPlaylist[myPlaylist.length - 1])
+
+// Array PART 3:
+myPlaylist.push("Pink Matter")
+myPlaylist.unshift("Chanel")
+console.log(myPlaylist)
+console.log(myPlaylist.length)
+
+// Array PART 4:
+myPlaylist[1] = "White Ferrari"
+console.log(myPlaylist)
+
+// last item = fruits[fruits.length - 1]
+// to show: add console.log to beginning
+
+
+// to append, its .push(item), adds item to end of list and changes length
+// pop is the same, .pop() removes the last item and returns the list
+
+// listname.includes(value), to find if a value is in list
+
+// an array of numbers
+
+
 
 
 // Arrow Functions
